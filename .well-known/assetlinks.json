@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.biswajit93657626_dot.twa",
+        "sha256_cert_fingerprints": ["DF:C7:09:A8:0C:47:06:1D:CD:7E:59:45:BA:15:AB:14:49:53:8F:53:77:CF:2C:15:AF:89:B7:44:44:BC:84:08"]
+      }
+    }]
